@@ -11,17 +11,17 @@ After V5 under the hood changes like
 5. Images locally stored 
 6. Added ReadMe.txt 
 7. Added Privacy Policy & Medical Disclaimer (privacy.html)
-V13 Added social media mentions
-V14 Text About Dr Kohli increased
-V15 Address changed along with some formatting throughout the html
-V16 index.html and privacy.html merged into index.html
-V19 Change from Formspree to formbricks
-V21 Photo changed from url to base64 (Image also changed)
-V22 Photo changed from base64 to Cloudinary
-V23 Added Two More boxes along with another photo change
-V24 Cancelled
-V25 Added Clinical Gallery
+8. V13 Added social media mentions
+9. V14 Text About Dr Kohli increased
+10. V15 Address changed along with some formatting throughout the html
+11. V16 index.html and privacy.html merged into index.html
+12 .V19 Change from Formspree to formbricks
+13. V21 Photo changed from url to base64 (Image also changed)
+14. V22 Photo changed from base64 to Cloudinary
+15. V23 Added Two More boxes along with another photo change
+16. V24 Cancelled
+17. V25 Added Clinical Gallery
 Credits to:
-           Formspree
-           Html made by Tan-0915                                     
+1. Formspree
+2. Html made by Tan-0915                                     
                                    
